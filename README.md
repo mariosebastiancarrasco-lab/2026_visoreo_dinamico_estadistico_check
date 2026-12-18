@@ -1,0 +1,1 @@
+# 2026_visoreo_dinamico_estadistico_check
